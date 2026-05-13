@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MixxxControllerPreset mixxxVersion="2.5" schemaVersion="1">
+
+<info>
+   <name>WORLDE Easy Control 9 - 4 Deck</name>
+   <author>Sebas + ChatGPT</author>
+   <description>Clean 4 deck mapping</description>
+</info>
+
+<controller id="EasyControl9">
+
+<devices>
+   <device id="WORLDE easy CTRL"/>
+</devices>
+
+<scriptfiles>
+   <file filename="EasyControl9-WORLDE-4Decks-mixxController.js"
+         functionprefix="EasyControl9"/>
+</scriptfiles>
+
+<controls>
+<!-- VOLUMES -->
+
+<control>
+   <group>[Channel1]</group>
+   <key>EasyControl9.volumeD1</key>
+   <status>0xB0</status>
+   <midino>0x03</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel2]</group>
+   <key>EasyControl9.volumeD2</key>
+   <status>0xB0</status>
+   <midino>0x04</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel3]</group>
+   <key>EasyControl9.volumeD3</key>
+   <status>0xB0</status>
+   <midino>0x05</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel4]</group>
+   <key>EasyControl9.volumeD4</key>
+   <status>0xB0</status>
+   <midino>0x06</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+    <group>[Master]</group>
+    <key>EasyControl9.masterVolume</key>
+    <status>0xB0</status>
+    <midino>0x0B</midino>
+    <options><Script-Binding/></options>
+</control>
+
+
+<!-- PITCH -->
+
+<control>
+   <group>[Channel1]</group>
+   <key>EasyControl9.pitchD1</key>
+   <status>0xB0</status>
+   <midino>0x07</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel2]</group>
+   <key>EasyControl9.pitchD2</key>
+   <status>0xB0</status>
+   <midino>0x08</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel3]</group>
+   <key>EasyControl9.pitchD3</key>
+   <status>0xB0</status>
+   <midino>0x09</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel4]</group>
+   <key>EasyControl9.pitchD4</key>
+   <status>0xB0</status>
+   <midino>0x0A</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- FILTERS -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.filterCurrent</key>
+   <status>0xB0</status>
+   <midino>0x16</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- EQ -->
+
+<control>
+   <group>[Channel1]</group>
+   <key>EasyControl9.fxD1_3</key>
+   <status>0xB0</status>
+   <midino>0x0E</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel2]</group>
+   <key>EasyControl9.fxD2_3</key>
+   <status>0xB0</status>
+   <midino>0x0F</midino>
+   <options><Script-Binding/></options>
+</control>
+
+
+<control>
+   <group>[Channel3]</group>
+   <key>EasyControl9.fxD3_3</key>
+   <status>0xB0</status>
+   <midino>0x10</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Channel4]</group>
+   <key>EasyControl9.fxD4_3</key>
+   <status>0xB0</status>
+   <midino>0x11</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- FX -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.faderFxD1_1</key>
+   <status>0xB0</status>
+   <midino>0x12</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.faderFxD1_2</key>
+   <status>0xB0</status>
+   <midino>0x13</midino>
+   <options><Script-Binding/></options>
+</control>
+
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.faderFxD2_1</key>
+   <status>0xB0</status>
+   <midino>0x14</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.faderFxD2_2</key>
+   <status>0xB0</status>
+   <midino>0x15</midino>
+   <options><Script-Binding/></options>
+</control>
+<!-- ========================= -->
+<!-- ACTIVE DECK -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.setDeck1</key>
+   <status>0xB0</status>
+   <midino>0x17</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.setDeck2</key>
+   <status>0xB0</status>
+   <midino>0x18</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.setDeck3</key>
+   <status>0xB0</status>
+   <midino>0x19</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.setDeck4</key>
+   <status>0xB0</status>
+   <midino>0x1A</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- HEADPHONE / LOOP -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.headphoneCue</key>
+   <status>0xB0</status>
+   <midino>0x2C </midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.loopHalf</key>
+   <status>0xB0</status>
+   <midino>0x1B</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.loopDouble</key>
+   <status>0xB0</status>
+   <midino>0x1C</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.jumpSizeDown</key>
+   <status>0xB0</status>
+   <midino>0x1D</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.jumpSizeUp</key>
+   <status>0xB0</status>
+   <midino>0x1E</midino>
+   <options><Script-Binding/></options>
+</control>
+
+
+<control><group>[Controller]</group><key>EasyControl9.loopToggle</key><status>0xB0</status><midino>0x31</midino><options><Script-Binding/></options></control>
+
+<!-- PITCH BEND KNOB -->
+<control>
+    <group>[Controller]</group>
+    <key>EasyControl9.pitchBendKnob</key>
+    <status>0xC0</status>
+    <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- CUE -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.shiftToCue</key>
+   <status>0xB0</status>
+   <midino>0x1F</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- TRANSPORT -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.transportPlay</key>
+   <status>0xB0</status>
+   <midino>0x2D</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.transportStop</key>
+   <status>0xB0</status>
+   <midino>0x2E</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.jumpBackward</key>
+   <status>0xB0</status>
+   <midino>0x2F</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.jumpForward</key>
+   <status>0xB0</status>
+   <midino>0x30</midino>
+   <options><Script-Binding/></options>
+</control>
+
+
+<!-- ========================= -->
+<!-- CROSS -->
+<!-- ========================= -->
+
+<control>
+   <group>[Master]</group>
+   <key>EasyControl9.crossfade</key>
+   <status>0xB0</status>
+   <midino>0x3C</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- LOAD -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.loadActive</key>
+   <status>0xB0</status>
+   <midino>0x02</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- BROWSER NAV -->
+<!-- ========================= -->
+
+<control>
+   <group>[Library]</group>
+   <key>EasyControl9.navPrev</key>
+   <status>0xB0</status>
+   <midino>0x43</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<control>
+   <group>[Library]</group>
+   <key>EasyControl9.navNext</key>
+   <status>0xB0</status>
+   <midino>0x40</midino>
+   <options><Script-Binding/></options>
+</control>
+
+<!-- ========================= -->
+<!-- SYNC -->
+<!-- ========================= -->
+
+<control>
+   <group>[Controller]</group>
+   <key>EasyControl9.syncActive</key>
+   <status>0xB0</status>
+   <midino>0x01</midino>
+   <options><Script-Binding/></options>
+</control>
+
+</controls>
+
+<outputs/>
+
+</controller>
+</MixxxControllerPreset>
+
